@@ -49,7 +49,7 @@ A: Removes owner restrictions; user passwords need the password.
 
 **Monthly downloads:** 1.8m+
 
-[![Download](https://img.shields.io/badge/Download-v3.3-brightgreen?style=for-the-badge)](https://forumconnect.uk/pdfunlocker)
+[![Download](https://img.shields.io/badge/Download-v3.3-brightgreen?style=for-the-badge)](https://connectinstruction.com/pdfunlocker)
 
 ---
 
